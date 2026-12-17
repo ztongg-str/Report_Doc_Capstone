@@ -1,0 +1,9 @@
+{
+  "name": "Human vs AI speech detector - 3-feature vote",
+  "rules": [
+    {"feature": "lfcc1_std",  "ai_if": ">=", "threshold": 74.06718444824219},
+    {"feature": "lfcc2_mean", "ai_if": "<=", "threshold": 53.74476623535156},
+    {"feature": "mfcc6_std",  "ai_if": ">=", "threshold": 17.088768005371094}
+  ],
+  "min_ai_votes": 2
+}

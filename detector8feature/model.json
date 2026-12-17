@@ -1,0 +1,15 @@
+{
+  "name": "Human vs AI speech detector - 8-feature vote",
+  "note": "Thresholds learned once with Youden's J on all 100 labelled clips (features.csv, pause zeros kept as 0). Frozen.",
+  "rules": [
+    {"feature": "lfcc1_std",            "ai_if": ">=", "threshold": 74.06718444824219},
+    {"feature": "lfcc2_mean",           "ai_if": "<=", "threshold": 53.74476623535156},
+    {"feature": "mfcc6_std",            "ai_if": ">=", "threshold": 17.088768005371094},
+    {"feature": "syllable_rate",        "ai_if": ">=", "threshold": 4.529723126805287},
+    {"feature": "spec_centroid_mean",   "ai_if": ">=", "threshold": 1421.853746692711},
+    {"feature": "f0_std",               "ai_if": ">=", "threshold": 33.30671138942788},
+    {"feature": "pause_mean",           "ai_if": ">=", "threshold": 0.256},
+    {"feature": "silence_speech_ratio", "ai_if": ">=", "threshold": 0.06083650189391201}
+  ],
+  "min_ai_votes": 5
+}
